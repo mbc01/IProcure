@@ -1,0 +1,1 @@
+import "./globals.css";import{AppShell}from"../components/app-shell";export const metadata={title:"IProcure",description:"Transparency by Design."};export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body><AppShell>{children}</AppShell></body></html>}

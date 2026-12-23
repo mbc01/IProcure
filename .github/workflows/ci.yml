@@ -13,7 +13,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Ensure no tracked dotenv files
         run: |
-          ! git ls-files | grep -E '(^|/)\.env($|\.)' | grep -v '^\.env\.example$'
+          ! git ls-files | grep -E '(^|/)\.env($|\.)' | grep -vE '(^|/)\.env\.example$'
       - name: Validate Compose configuration
         run: docker compose --env-file .env.example config --quiet
 

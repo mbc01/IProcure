@@ -1,0 +1,1 @@
+export default function Organisations(){return <><div className="eyebrow">Organisation context</div><h1 className="title">Organisation setup</h1><section className="panel"><p>Organisation selection and administration will be available after OIDC integration and organisation-context design are approved.</p></section></>}

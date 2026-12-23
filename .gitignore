@@ -14,6 +14,7 @@ apps/web/node_modules/
 apps/web/.next/
 apps/web/out/
 apps/web/coverage/
+apps/web/test-results/
 
 # Python
 services/ai-engine/.venv/
@@ -30,3 +31,6 @@ Thumbs.db
 data/
 storage/
 *.log
+
+# TypeScript incremental build cache
+*.tsbuildinfo
